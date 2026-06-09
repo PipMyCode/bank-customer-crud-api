@@ -157,6 +157,3 @@ This project helped me practice:
 - Testing API endpoints with Postman
 - Using H2 as an in-memory database
 
-## Author
-
-Marcus Adigun
